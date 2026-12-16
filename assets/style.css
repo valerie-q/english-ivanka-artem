@@ -240,3 +240,25 @@ textarea.write:focus { border-color: var(--c); }
 .heart { color: #e0567f; font-size: 20px; }
 
 .lesson-end { text-align: center; margin: 36px 0 0; }
+
+/* пояснення українською (за кнопкою) */
+.btn-explain { background: #ece4f8; color: #6a46b3; font-size: 15px; padding: 7px 14px; margin-top: 10px; }
+.explain { display: none; margin-top: 10px; padding: 12px 14px; background: #fff; border-radius: 10px; font-size: 16px; }
+.explain.open { display: block; }
+.explain p { margin: 0 0 8px; }
+.explain p:last-child { margin-bottom: 0; }
+
+/* аудіо */
+.audio { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 0 0 14px; padding: 10px 14px; background: #eef5ff; border-radius: 14px; }
+.audio .track { font-weight: 800; color: #2f7fd8; white-space: nowrap; }
+.audio audio { flex: 1; min-width: 220px; height: 40px; }
+
+/* емодзі-картки зі словами */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin-bottom: 6px; }
+.card { background: #faf7f2; border: 2px solid var(--line); border-radius: 14px; padding: 10px 8px 12px; text-align: center; }
+.card .e { display: block; font-size: 44px; line-height: 1.2; margin-bottom: 6px; }
+.card .gap { max-width: 100%; }
+
+/* T/F: кнопки праворуч від речення */
+.tf .choices { margin-left: 8px; }
+.audio-missing { flex: 1; color: var(--muted); font-weight: 700; font-size: 15px; border: 2px dashed #b9cde8; border-radius: 10px; padding: 8px 12px; }
