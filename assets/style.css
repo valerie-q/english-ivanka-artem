@@ -262,3 +262,8 @@ textarea.write:focus { border-color: var(--c); }
 /* T/F: кнопки праворуч від речення */
 .tf .choices { margin-left: 8px; }
 .audio-missing { flex: 1; color: var(--muted); font-weight: 700; font-size: 15px; border: 2px dashed #b9cde8; border-radius: 10px; padding: 8px 12px; }
+
+/* текст для читання */
+.reading { background: #faf7f2; border-left: 5px solid var(--c); border-radius: 12px; padding: 14px 18px; margin: 0 0 16px; font-size: 18px; }
+.reading p { margin: 0 0 10px; }
+.reading p:last-child { margin-bottom: 0; }
