@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My lessons</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="student">
+  <header class="top">
+    <div class="top-in">
+      <a class="back" href="index.html">← Змінити учня</a>
+      <h1 id="title"></h1>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="todo-section">
+      <h2 class="section-title">📌 Треба зробити</h2>
+      <div id="todo" class="todo-list"></div>
+    </section>
+
+    <section>
+      <h2 class="section-title">📚 Уроки</h2>
+      <div id="lessons" class="lesson-list"></div>
+    </section>
+  </main>
+
+<script src="data.js"></script>
+<script src="assets/student.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LESSON TITLE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<!-- Для ДЗ без кнопки «Відповідь»: <body data-no-answer> -->
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="back" data-back href="../student.html">← Мої уроки</a>
+    <h1>LESSON TITLE</h1>
+    <div class="meta">Wider World 2 · Unit X.X · тема</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== РОЗМОВА (без кнопок) ===== -->
+  <section class="task">
+    <h2><span class="num">1</span> Warm up</h2>
+    <p class="instr">Answer the questions.</p>
+    <ul class="speak">
+      <li>Question one?</li>
+      <li>Question two?</li>
+    </ul>
+  </section>
+
+  <!-- ===== КАРТИНКА ===== -->
+  <section class="task">
+    <h2><span class="num">2</span> Look</h2>
+    <figure class="pic">
+      <img src="../images/назва.jpg" alt="">
+      <figcaption>Підпис (можна прибрати)</figcaption>
+    </figure>
+    <!-- кілька картинок сіткою: -->
+    <div class="pics">
+      <figure><img src="../images/1.jpg" alt=""><figcaption>word 1</figcaption></figure>
+      <figure><img src="../images/2.jpg" alt=""><figcaption>word 2</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===== ПРАВИЛО + ПРОПУСКИ ===== -->
+  <section class="task">
+    <h2><span class="num">3</span> Grammar</h2>
+    <div class="rule">
+      <h3>Rule title</h3>
+      <p>Пояснення або таблиця.</p>
+    </div>
+    <p class="instr">Complete the sentences.</p>
+    <ol>
+      <!-- кілька правильних варіантів через | -->
+      <li>She <input class="gap" data-answer="went"> to school yesterday.</li>
+      <li>They <input class="gap" data-answer="didn't play|did not play"> football.</li>
+      <!-- випадаючий список: -->
+      <li>I <select class="gap" data-answer="was"><option></option><option>was</option><option>were</option></select> at home.</li>
+    </ol>
+    <!-- підказка: лише за кнопкою, не в тексті завдання -->
+    <div class="hint">Текст підказки.</div>
+  </section>
+
+  <!-- ===== ВИБІР ВАРІАНТА ===== -->
+  <section class="task">
+    <h2><span class="num">4</span> Choose</h2>
+    <ol>
+      <li>He
+        <span class="choices"><button class="choice" data-correct>played</button><button class="choice">plaied</button></span>
+        tennis.</li>
+    </ol>
+  </section>
+
+  <!-- ===== ПОРЯДОК СЛІВ (слова через пробіл; data-end — знак у кінці) ===== -->
+  <section class="task">
+    <h2><span class="num">5</span> Make sentences</h2>
+    <p class="instr">Click the words in the correct order.</p>
+    <div class="order" data-answer="Did you watch TV yesterday" data-end="?"></div>
+    <div class="order" data-answer="I went to the park"></div>
+  </section>
+
+  <!-- ===== WORDWALL ===== -->
+  <section class="task">
+    <h2><span class="num">6</span> Game time 🎮</h2>
+    <div class="embed wordwall">
+      <iframe src="https://wordwall.net/embed/ТУТ_ID" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- ===== YOUTUBE ===== -->
+  <section class="task">
+    <h2><span class="num">7</span> Watch 📺</h2>
+    <div class="embed">
+      <iframe src="https://www.youtube.com/embed/ТУТ_ID" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <!-- ===== ПИСЬМО ===== -->
+  <section class="task">
+    <h2><span class="num">8</span> Write ✍️</h2>
+    <p class="instr">Write 5 sentences about…</p>
+    <textarea class="write" placeholder="Start here…"></textarea>
+  </section>
+
+  <p class="lesson-end"><a class="btn btn-main" data-back href="../student.html">← Назад до уроків</a></p>
+</main>
+
+<script src="../assets/lesson.js"></script>
+</body>
+</html>
