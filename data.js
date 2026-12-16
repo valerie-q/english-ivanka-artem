@@ -11,15 +11,15 @@ const STUDENTS = {
 
 const LESSONS = [
   {
-    date: '2026-12-18',                       // дата уроку (РРРР-ММ-ДД)
-    unit: 'Wider World 2 · Starter 0.1',
-    title: "Lee's family",
-    lesson: 'lessons/01-starter-family.html', // або повне посилання https://...
+    date: '2026-12-16',                       // дата уроку (РРРР-ММ-ДД)
+    unit: 'Wider World 2 · Starter 0.3, 0.4 + Revision',
+    title: "Amy's home & Krystal",
+    lesson: 'lessons/01-starter-revision.html', // або повне посилання https://...
     // for: ['artem'],                         // розкоментуй, якщо урок лише для одного учня
     homework: [
       {
-        title: 'Have got, my / his / her',
-        file: 'homework/01-starter-family.html',
+        title: 'There is/are, a/the, can/can\'t',
+        file: 'homework/01-starter-revision.html',
         due: '2026-12-22',                    // до якої дати зробити
         // for: ['ivanka'],                   // розкоментуй, якщо ДЗ лише для одного
       },
