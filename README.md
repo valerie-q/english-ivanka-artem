@@ -14,7 +14,8 @@ assets/student.js       логіка сторінки учня
 lessons/                файли уроків
 lessons/_template.html  шаблон з усіма видами вправ
 homework/               файли ДЗ
-images/                 картинки
+images/                 картинки (скриншоти текстів з підручника тощо)
+audio/                  аудіо з підручника: 1-11.mp3, 1-12.mp3 …
 ```
 
 ## Публікація на GitHub Pages
@@ -58,11 +59,15 @@ images/                 картинки
 | Порядок слів | `<div class="order" data-answer="Did you go out" data-end="?"></div>` |
 | Підказка | `<div class="hint">…</div>` в кінці `.task` (відкривається лише кнопкою) |
 | Правило | `<div class="rule"><h3>…</h3>…</div>` |
+| Пояснення українською | `<div class="explain"><p>…</p></div>` всередині `.rule` (кнопка додається сама) |
+| Аудіо | `<div class="audio"><span class="track">🔊 1.11</span><audio controls preload="none" src="../audio/1-11.mp3"></audio></div>` |
 | Розмова | `<ul class="speak"><li>…</li></ul>` |
 | Письмо | `<textarea class="write"></textarea>` (текст зберігається, є кнопка «Скопіювати») |
 | Картинка | `<figure class="pic"><img src="../images/x.jpg"></figure>` |
 | Wordwall | `<div class="embed wordwall"><iframe src="https://wordwall.net/embed/ID" allowfullscreen></iframe></div>` |
 | YouTube | `<div class="embed"><iframe src="https://www.youtube.com/embed/ID" allowfullscreen></iframe></div>` |
+
+Якщо картинки чи аудіо ще немає в папці, на сторінці буде видно рамку з назвою файлу, який треба додати.
 
 Кнопки «Перевірити», «Підказка», «Відповідь» додаються автоматично в кожен блок `<section class="task">`, де є вправи.
 
