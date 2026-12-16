@@ -112,6 +112,42 @@
     o.classList.add('shown');
   };
 
+  // ---------- картинки й аудіо, яких ще немає → помітна заглушка з назвою файлу ----------
+  document.querySelectorAll('.pic img, .pics img').forEach((img) => {
+    const mark = () => {
+      const ph = document.createElement('div');
+      ph.className = 'placeholder';
+      ph.textContent = 'Додай картинку: ' + img.getAttribute('src').replace('../', '');
+      img.replaceWith(ph);
+    };
+    if (img.complete && img.naturalWidth === 0) mark(); else img.addEventListener('error', mark);
+  });
+  document.querySelectorAll('.audio audio').forEach((au) => {
+    au.addEventListener('error', () => {
+      const ph = document.createElement('span');
+      ph.className = 'audio-missing';
+      ph.textContent = 'Немає файлу: ' + au.getAttribute('src').replace('../', '');
+      au.replaceWith(ph);
+    }, true);
+    // preload="none" не завантажує файл, тому перевіряємо, чи він існує
+    fetch(au.getAttribute('src'), { method: 'HEAD' })
+      .then((r) => { if (!r.ok) au.dispatchEvent(new Event('error')); })
+      .catch(() => {});
+  });
+
+  // ---------- ПОЯСНЕННЯ УКРАЇНСЬКОЮ: <div class="explain">…</div> (зазвичай усередині .rule) ----------
+  document.querySelectorAll('.explain').forEach((ex) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'btn btn-explain';
+    b.textContent = '🇺🇦 Пояснення українською';
+    b.addEventListener('click', () => {
+      ex.classList.toggle('open');
+      b.textContent = ex.classList.contains('open') ? '✕ Сховати пояснення' : '🇺🇦 Пояснення українською';
+    });
+    ex.before(b);
+  });
+
   // ---------- WRITING: <textarea class="write"></textarea> ----------
   document.querySelectorAll('textarea.write').forEach((ta, i) => {
     const k = 'write:' + location.pathname + ':' + (sid || '') + ':' + i;
