@@ -25,4 +25,10 @@ const LESSONS = [
       },
     ],
   },
+  {
+    date: '2026-12-22',                       // tut
+    unit: 'Wider World 2 · Starter 0.3, 0.4 + Revision',
+    title: "Amy's home & Krystal",
+    lesson: 'lessons/lesson2.html', 
+  },
 ];
